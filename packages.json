@@ -4,5 +4,11 @@
     "url" : "https://github.com/open-and-sustainable/prismaid",
     "branch" : "main",
     "subdir": "r-package"
+  },
+  {
+    "package": "jacquard",
+    "url": "https://github.com/open-and-sustainable/jacquard",
+    "branch": "*release",
+    "subdir": "r-package"
   }
 ]
